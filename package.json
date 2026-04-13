@@ -1,0 +1,22 @@
+{
+  "name": "code-promo-perfumesclub",
+  "version": "1.0.0",
+  "description": "Recuperation automatique de codes promo Perfumes Club depuis shopilo.fr",
+  "main": "index.js",
+  "keywords": [
+    "code-promo",
+    "code-promo-perfumes-club",
+    "bon-de-reduction-perfumes-club",
+    "coupon-perfumes-club",
+    "reductions",
+    "shopilo",
+    "coupons"
+  ],
+  "author": "shopilo-fr",
+  "license": "MIT",
+  "homepage": "https://shopilo.fr/reductions/perfumesclub.fr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shopilo-fr/code-promo-perfumesclub.git"
+  }
+}
